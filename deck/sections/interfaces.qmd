@@ -1,5 +1,5 @@
 # Working with an agent
-Practical advice for this afternoon
+Practical advice
 
 ## Three ways in
 
