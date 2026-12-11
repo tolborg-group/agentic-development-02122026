@@ -101,7 +101,7 @@ For C.8: sorting orbitals at each k-point cannot fix an inconsistent phase betwe
 symmetry-related k-points; in degenerate manifolds it may even hide the real defect.
 :::
 
-## What we can learn [(our reading)]{.muted}
+## What we can learn {.muted}
 
 ::: {.compact .wide}
 1. **Tests are imperfect oracles, in both directions.** Too loose (RDKit C.5), too strict (C.6), per §5.2.

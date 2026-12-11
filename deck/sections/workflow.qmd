@@ -49,6 +49,38 @@ Reviewing the tests before implementation matters because if the agent writes bo
 tests and code, they can quietly fit each other, which is the alpha = 0.27 pattern.
 :::
 
+## Same loop, different field
+
+[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills): skills that give coding agents
+a senior engineer's workflow, written for **web development**. ~124k GitHub stars.
+
+::: {.compact .wide}
+| agent-skills (web) | My loop (science) |
+|---|---|
+| **Define:** interview the user, write a spec before any code | **1 · Spec:** theory, equations, invariants, limits |
+| **Plan:** small tasks with acceptance criteria | Milestones, agreed in plan mode |
+| **Build:** test-driven, one thin slice at a time | **2 · Tests first**, then **3 · Implement** |
+| **Verify:** "tests are proof", evidence over "seems right" | **4 · Validate** on a real example |
+| **Review:** code review before merging | **4 · Review** results and code |
+:::
+
+::: {.wide}
+[Stars don't make it right, but they show many developers find this structure worth using.
+We arrived at the same loop from a different direction.]{.muted}
+:::
+
+::: notes
+Star count checked 2026-12-11 (~124k stars, ~13k forks).
+The structure carries over; what fills each gate is domain knowledge. Their "verify" is
+browser testing and Core Web Vitals; ours is electron count, symmetries, limits and a
+validation document.
+One difference: their test-driven skill lets the agent write the tests. I put a human gate
+on the tests, because of the alpha = 0.27 pattern where tests and code fit each other.
+Their last stage, Ship (CI, staged rollouts, launch), has no clear counterpart in a research milestone.
+Every skill there has a "rationalizations" table: excuses the agent gives for skipping a
+step ("I'll add tests later") and why not to accept them. Agents default to the shortest path.
+:::
+
 ## Quarto as shared context
 
 :::: {.columns}
@@ -125,16 +157,4 @@ Hermiticity, symmetries, limits. Those are exactly the checks AInsteinBench says
 agent lacked.
 mutmut answers the "tests too loose" failure: if mutating the code doesn't break a test,
 the test isn't checking much.
-:::
-
-## How this maps to the evidence
-
-::: {.compact .wide}
-| Practice | Supported by | Complicated by / open |
-|---|---|---|
-| Spec names invariants, limits, where domain knowledge matters | Failures sit exactly there (AInsteinBench C.8, C.9; Nguyen's α) | — |
-| Tests first, reviewed | Oracle tests drove 10 of 15 fixes (Nguyen) | Tests can be too loose or too strict (AInsteinBench §5.2): hence the review |
-| Validation on a real example | Single-point tests hid α (Nguyen) | One example is still one point |
-| Small milestones with human gates | 33 stuck sessions (Nguyen); success comes early (AInsteinBench §4.3) | No study compares gated and hands-off workflows |
-| Reviewability as the goal | Perceived productivity tracks lines accepted (O'Brien) | How to measure reviewability is open |
 :::

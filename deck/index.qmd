@@ -6,7 +6,13 @@ date: 2026-12-02
 
 # Introduction
 
-- Using *"agentic development"* for scientific software projects. 
+- Will discuss three cases of agentic development in a scientific context
+
+- Workflow with agentic development
+
+- Tools to use when developing in a collaborative setting (including agents).
+
+- Practical stuff
 
 {{< include cases/nguyen.qmd >}}
 
@@ -20,6 +26,5 @@ date: 2026-12-02
 
 {{< include sections/interfaces.qmd >}}
 
-# Discussion {.closing-slide}
+# The End {.closing-slide}
 
-Questions?
